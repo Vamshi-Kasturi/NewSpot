@@ -46,6 +46,7 @@ export default function Navbar() {
             placeholder="Search news, topics, or keywords..."
             name="search"
             id="search"
+            aria-label="Search news, topics, or keywords"
             value={searchInput}
             onChange={(e) => setSearchInput(e.target.value)}
           />

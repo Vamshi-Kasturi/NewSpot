@@ -165,8 +165,15 @@ check(fileExistsNonEmpty(vercelPath), "vercel.json exists");
 try {
   const vercelConfig = JSON.parse(readText(vercelPath));
   check(
-    Array.isArray(vercelConfig.rewrites) && vercelConfig.rewrites.length > 0,
-    "vercel.json defines SPA rewrites"
+    Array.isArray(vercelConfig.rewrites) &&
+      vercelConfig.rewrites.some(
+        (r) => r.source === "/(.*)" && r.destination === "/index.html"
+      ),
+    'vercel.json defines catch-all SPA rewrite "/(.*)" -> "/index.html"'
+  );
+  check(
+    vercelConfig.cleanUrls !== true,
+    "vercel.json omits cleanUrls so SPA rewrites resolve cleanly"
   );
   const headerSources = (vercelConfig.headers || []).map((h) => h.source);
   check(headerSources.includes("/llms.txt"), "vercel.json configures headers for /llms.txt");

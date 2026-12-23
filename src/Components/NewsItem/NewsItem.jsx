@@ -4,7 +4,7 @@ import { assets } from "../../assets/img";
 import { useNews } from "../../context/NewsContext";
 import { formatTimeAgo, estimateReadTime } from "../../utils/formatters";
 
-export default function NewsItem({ data }) {
+export default function NewsItem({ data, isPriority = false }) {
   const { isBookmarked, toggleBookmark } = useNews();
   const [copied, setCopied] = useState(false);
   const [imageError, setImageError] = useState(false);
@@ -47,7 +47,8 @@ export default function NewsItem({ data }) {
           src={imageUrl}
           alt={data.title || "News article"}
           onError={() => setImageError(true)}
-          loading="lazy"
+          loading={isPriority ? "eager" : "lazy"}
+          fetchPriority={isPriority ? "high" : "auto"}
         />
         {/* Source Badge */}
         <span className="source-badge">

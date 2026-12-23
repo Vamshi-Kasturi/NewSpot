@@ -64,8 +64,12 @@ describe("Static SEO, OG, GSC & LLM discoverability assets", () => {
 
   test("vercel.json configures SPA rewrites and MIME headers", () => {
     const vercel = JSON.parse(fs.readFileSync(path.join(ROOT, "vercel.json"), "utf8"));
-    expect(Array.isArray(vercel.rewrites)).toBe(true);
-    expect(vercel.rewrites.length).toBeGreaterThan(0);
+    expect(vercel.cleanUrls).not.toBe(true);
+    expect(vercel.rewrites).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ source: "/(.*)", destination: "/index.html" }),
+      ])
+    );
     const sources = vercel.headers.map((h) => h.source);
     expect(sources).toContain("/llms.txt");
     expect(sources).toContain("/sitemap.xml");

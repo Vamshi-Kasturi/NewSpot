@@ -97,6 +97,7 @@ export default function Footer() {
               <input
                 type="email"
                 placeholder="Enter your email"
+                aria-label="Email address for daily briefing"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}

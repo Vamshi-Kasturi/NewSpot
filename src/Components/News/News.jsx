@@ -196,6 +196,7 @@ export default function News({
                 <NewsItem
                   key={article.uuid || `${article.url || "article"}-${index}`}
                   data={article}
+                  isPriority={index < 3}
                 />
               ))}
             </div>
