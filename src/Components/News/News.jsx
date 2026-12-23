@@ -7,8 +7,15 @@ import InfiniteScroll from "react-infinite-scroll-component";
 import { useNews } from "../../context/NewsContext";
 import { getMockArticlesForCategory } from "../../data/mockNews";
 import { useSearchParams } from "react-router-dom";
+import SeoHead from "../SEO/SeoHead";
 
-export default function News({ category = "general", pageSize = 9, isSaved = false }) {
+export default function News({
+  category = "general",
+  pageSize = 9,
+  isSaved = false,
+  isSearch = false,
+  isNotFound = false,
+}) {
   const { country, bookmarks } = useNews();
   const [searchParams] = useSearchParams();
   const searchQuery = searchParams.get("q") || "";
@@ -122,11 +129,19 @@ export default function News({ category = "general", pageSize = 9, isSaved = fal
 
   return (
     <main className="news-bg">
+      <SeoHead
+        category={category}
+        searchQuery={searchQuery}
+        isSaved={isSaved}
+        isSearch={isSearch}
+        isNotFound={isNotFound}
+        articles={data}
+      />
       <div className="news-place">
         {/* Header section with category title and stats */}
         <div className="news-header-section">
           <div className="heading">
-            <h2>{headingTitle}</h2>
+            <h1>{headingTitle}</h1>
             <p className="news-subtitle">
               {isSaved
                 ? `You have ${bookmarks.length} saved article${bookmarks.length === 1 ? "" : "s"}`

@@ -31,9 +31,9 @@ export default function App() {
           <Route path="/entertainment" element={<News pageSize={pageSize} key="entertainment" category="entertainment" />} />
           <Route path="/health" element={<News pageSize={pageSize} key="health" category="health" />} />
           <Route path="/science" element={<News pageSize={pageSize} key="science" category="science" />} />
-          <Route path="/search" element={<News pageSize={pageSize} key="search" />} />
+          <Route path="/search" element={<News pageSize={pageSize} key="search" isSearch={true} />} />
           <Route path="/saved" element={<News pageSize={pageSize} key="saved" isSaved={true} />} />
-          <Route path="*" element={<News pageSize={pageSize} key="notfound" category="general" />} />
+          <Route path="*" element={<News pageSize={pageSize} key="notfound" category="general" isNotFound={true} />} />
         </Routes>
         <Footer />
         <BackToTop />
