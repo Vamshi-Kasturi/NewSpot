@@ -1,72 +1,41 @@
-# Getting Started with Create React App
+# NewSpot — Daily Global News & Breaking Headlines
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Live Site: [https://newspot.vercel.app/](https://newspot.vercel.app/)
 
-## Available Scripts
+NewSpot is a responsive React news aggregation web application delivering real-time headlines across **World**, **Business**, **Technology**, **Sports**, **Entertainment**, **Health**, and **Science** for five regional editions (`in`, `us`, `gb`, `ca`, `au`), complete with instant keyword search, local bookmarks, dark/light themes, and full SEO & LLM search discoverability.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **7 News Categories**: General/World (`/`), Business (`/business`), Technology (`/tech`), Sports (`/sports`), Entertainment (`/entertainment`), Health (`/health`), and Science (`/science`).
+- **Multi-Region Editions**: Switch live news locales between India, United States, United Kingdom, Canada, and Australia.
+- **Instant Search & Bookmarks**: Search across English-language global news (`/search?q=...`) and save articles locally (`/saved`).
+- **SEO & Open Graph**: Static and dynamic per-route `<title>`, `<meta name="description">`, canonical URLs, Open Graph (`og:*`) + Twitter Cards (`summary_large_image`), `1200x630` share preview (`public/og-image.png`), `sitemap.xml`, `robots.txt`, and Schema.org JSON-LD (`NewsMediaOrganization`, `WebSite`, `CollectionPage`, `BreadcrumbList`, `ItemList`).
+- **LLM / AI Search Optimization (GEO)**: Standards-compliant [`public/llms.txt`](public/llms.txt) and [`public/llms-full.txt`](public/llms-full.txt), explicit AI crawler allowances in [`public/robots.txt`](public/robots.txt), and semantic `<noscript>` fallback links in [`public/index.html`](public/index.html).
+- **Vercel SPA & Header Configuration**: [`vercel.json`](vercel.json) handles SPA route rewrites, security headers, and proper MIME/cache headers for `llms.txt`, `sitemap.xml`, and `robots.txt`.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Getting Started
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Prerequisites
 
-### `npm test`
+- Node.js 18+ (tested on Node 22)
+- An API token from [TheNewsAPI](https://www.thenewsapi.com/) set in `.env`:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```env
+REACT_APP_API=your_api_token_here
+```
 
-### `npm run build`
+### Scripts
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Command | Description |
+| --- | --- |
+| `npm start` | Start local development server at `http://localhost:3000` |
+| `npm test` | Run Jest in interactive watch mode |
+| `npm run test:ci` | Run all unit, integration, and SEO asset tests once |
+| `npm run build` | Build production bundle into `build/` |
+| `npm run verify:seo` | Validate SEO, OG, GSC, sitemap, robots, and `llms.txt` in `public/` |
+| `npm run verify:build` | Validate `public/` plus production output in `build/` |
+| `npm run check` | Run `test:ci`, `build`, and `verify:build` end-to-end |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Documentation
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# NewSpot
-# NewSpot
+- [SEO, Google Search Console & LLM Discoverability Guide](docs/SEO_AND_LLM_GUIDE.md)

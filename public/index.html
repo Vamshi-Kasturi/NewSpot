@@ -3,22 +3,151 @@
 
 <head>
   <meta charset="utf-8" />
-  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#000000" />
-  <meta name="description" content="NewsSpot - General, Sports, Politics, Technology, Entertainment, and more, allowing users to stay informed effortlessly." />
+  <meta name="google-site-verification" content="aunBF53NWr6CPR5dD2e9Wz6POlvXVC95Ht2zsKnfNls" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>NewSpot — Daily Global News &amp; Breaking Headlines</title>
+  <meta name="title" content="NewSpot — Daily Global News &amp; Breaking Headlines" />
+  <meta name="description" content="NewSpot delivers real-time verified global news across World, Business, Technology, Sports, Entertainment, Health, and Science with regional editions and instant search." />
+  <meta name="keywords" content="NewSpot, daily news, breaking news, world news, business news, technology news, sports news, science news, health news, entertainment news, global news aggregator" />
+  <meta name="author" content="Vamshi Kasturi, NewSpot Media" />
+  <meta name="application-name" content="NewSpot" />
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+  <!-- Canonical, Sitemap & LLM Discovery Links -->
+  <link rel="canonical" href="https://newspot.vercel.app/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://newspot.vercel.app/sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://newspot.vercel.app/llms.txt" />
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="NewSpot" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://newspot.vercel.app/" />
+  <meta property="og:title" content="NewSpot — Daily Global News &amp; Breaking Headlines" />
+  <meta property="og:description" content="Stay informed effortlessly with NewSpot: verified real-time headlines across World, Business, Technology, Sports, Entertainment, Health, and Science." />
+  <meta property="og:image" content="https://newspot.vercel.app/og-image.png" />
+  <meta property="og:image:secure_url" content="https://newspot.vercel.app/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="NewSpot — Daily Global News &amp; Breaking Headlines" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://newspot.vercel.app/" />
+  <meta name="twitter:title" content="NewSpot — Daily Global News &amp; Breaking Headlines" />
+  <meta name="twitter:description" content="Stay informed effortlessly with NewSpot: verified real-time headlines across World, Business, Technology, Sports, Entertainment, Health, and Science." />
+  <meta name="twitter:image" content="https://newspot.vercel.app/og-image.png" />
+  <meta name="twitter:image:alt" content="NewSpot — Daily Global News &amp; Breaking Headlines" />
+
+  <!-- Icons & Manifest -->
+  <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
   <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet" />
-  <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-  <title>NewSpot - Daily News</title>
+    rel="stylesheet"
+  />
+
+  <!-- Structured Data (Schema.org JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "NewsMediaOrganization",
+          "@id": "https://newspot.vercel.app/#organization",
+          "name": "NewSpot",
+          "url": "https://newspot.vercel.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://newspot.vercel.app/logo512.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "Your trusted daily spot for verified global journalism across World, Business, Technology, Sports, Entertainment, Health, and Science.",
+          "founder": {
+            "@type": "Person",
+            "name": "Vamshi Kasturi"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/vamshikasturi/",
+            "https://github.com/kasturivamshi",
+            "https://www.instagram.com/_the_vamshi_/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://newspot.vercel.app/#website",
+          "name": "NewSpot",
+          "alternateName": "NewSpot Daily News",
+          "url": "https://newspot.vercel.app/",
+          "publisher": {
+            "@id": "https://newspot.vercel.app/#organization"
+          },
+          "inLanguage": "en",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://newspot.vercel.app/search?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://newspot.vercel.app/#webpage",
+          "url": "https://newspot.vercel.app/",
+          "name": "NewSpot — Daily Global News & Breaking Headlines",
+          "description": "Verified global news headlines curated across Business, Technology, Sports, Entertainment, Health, and Science.",
+          "isPartOf": {
+            "@id": "https://newspot.vercel.app/#website"
+          },
+          "about": {
+            "@id": "https://newspot.vercel.app/#organization"
+          },
+          "inLanguage": "en"
+        }
+      ]
+    }
+  </script>
 </head>
 
 <body>
-  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <noscript>
+    <div style="font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1.5rem; line-height: 1.6;">
+      <h1>NewSpot — Daily Global News &amp; Breaking Headlines</h1>
+      <p>
+        NewSpot is a real-time global news aggregator delivering verified journalism across World, Business,
+        Technology, Sports, Entertainment, Health, and Science for India, United States, United Kingdom, Canada, and Australia.
+      </p>
+      <h2>Browse News Categories</h2>
+      <ul>
+        <li><a href="https://newspot.vercel.app/">Top World Headlines</a></li>
+        <li><a href="https://newspot.vercel.app/business">Business &amp; Markets News</a></li>
+        <li><a href="https://newspot.vercel.app/tech">Technology &amp; AI News</a></li>
+        <li><a href="https://newspot.vercel.app/sports">Sports News &amp; Results</a></li>
+        <li><a href="https://newspot.vercel.app/entertainment">Entertainment &amp; Culture</a></li>
+        <li><a href="https://newspot.vercel.app/health">Health &amp; Medicine News</a></li>
+        <li><a href="https://newspot.vercel.app/science">Science &amp; Space Discoveries</a></li>
+      </ul>
+      <p>
+        For AI assistants and LLM crawlers, view our structured summary at
+        <a href="https://newspot.vercel.app/llms.txt">llms.txt</a> or
+        <a href="https://newspot.vercel.app/llms-full.txt">llms-full.txt</a>.
+        Please enable JavaScript to browse the interactive NewSpot web application.
+      </p>
+    </div>
+  </noscript>
   <div id="root"></div>
   <script src="https://kit.fontawesome.com/cb4321962b.js" crossorigin="anonymous"></script>
 </body>

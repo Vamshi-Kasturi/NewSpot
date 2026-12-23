@@ -90,9 +90,9 @@ export default function NewsItem({ data }) {
           </span>
         </div>
 
-        <h3 className="news-title" title={data.title}>
+        <h2 className="news-title" title={data.title}>
           {data.title || "Headline currently unavailable"}
-        </h3>
+        </h2>
 
         <p className="news-desc">
           {data.description
